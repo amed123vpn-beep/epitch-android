@@ -1,0 +1,6 @@
+{
+  "name": "ePitch",
+  "description": "3D arcade Dream Team soccer game by VETADIENCE with Divisions, Cups, Online 1v1, Pack Openings, and Big Time Legends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
